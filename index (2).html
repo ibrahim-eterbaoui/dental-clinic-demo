@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عيادة النور لطب الأسنان — طنجة</title>
+<meta name="description" content="عيادة أسنان في طنجة: فحص، وتنظيف الجير، وحشو، وتقويم، وتجميل الأسنان. مواعيد سريعة وأسعار واضحة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0f1b22; --muted:#5b6b74; --line:#e2eaec;
+    --teal:#0f766e; --teal-dark:#0b5b55; --mint:#e8f5f2; --mint2:#f4fbf9;
+    --white:#fff; --radius:20px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--white); color:var(--ink);
+    font-family:'Tajawal','Noto Sans Arabic',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;
+    line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  img,svg{display:block}
+  .wrap{width:min(1120px,92vw); margin-inline:auto}
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:.5rem; font-size:.82rem; font-weight:500;
+    color:var(--teal-dark); background:var(--mint); border:1px solid #cfe9e4;
+    padding:.35rem .8rem; border-radius:999px;
+  }
+  .dot{width:6px;height:6px;border-radius:50%;background:var(--teal)}
+
+  header{position:sticky; top:0; z-index:20; background:rgba(255,255,255,.92); backdrop-filter:blur(10px); border-bottom:1px solid var(--line)}
+  .bar{display:flex; align-items:center; gap:1.5rem; height:76px}
+  .brand{display:flex; align-items:center; gap:.7rem; font-weight:800; font-size:1.12rem}
+  .brand small{display:block; font-weight:400; font-size:.72rem; color:var(--muted); letter-spacing:.04em}
+  nav{margin-inline-start:auto; display:flex; gap:1.4rem; font-size:.95rem; color:#40525b}
+  nav a:hover{color:var(--teal)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.8rem 1.35rem;border-radius:12px;font-weight:700;font-size:.95rem;border:1px solid transparent;transition:transform .15s ease,box-shadow .15s ease}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-main{background:linear-gradient(180deg,#149287,var(--teal)); color:#fff; box-shadow:0 10px 24px -12px rgba(15,118,110,.7)}
+  .btn-line{border-color:var(--line); color:var(--ink); background:#fff}
+  .btn-line:hover{border-color:var(--teal); color:var(--teal-dark)}
+
+  .hero{position:relative; overflow:hidden; padding:4rem 0 3.4rem; background:
+      radial-gradient(60% 70% at 85% 0%, #eaf7f4 0%, transparent 60%),
+      radial-gradient(50% 60% at 10% 100%, #f2f9fd 0%, transparent 55%);
+  }
+  .hero-grid{display:grid; grid-template-columns:1.1fr .9fr; gap:3rem; align-items:center}
+  h1{font-size:clamp(1.95rem,4.2vw,3.1rem); line-height:1.28; margin:1rem 0 .9rem; font-weight:800; letter-spacing:-.01em}
+  h1 em{font-style:normal; color:var(--teal)}
+  .lead{color:var(--muted); font-size:1.05rem; max-width:48ch; margin:0 0 1.5rem}
+  .cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.7rem}
+  .trust{display:flex;flex-wrap:wrap;gap:1.5rem;color:var(--muted);font-size:.9rem}
+  .trust b{color:var(--ink); font-weight:700}
+
+  .book{background:#fff; border:1px solid var(--line); border-radius:24px; padding:1.5rem; box-shadow:0 30px 60px -34px rgba(15,27,34,.35)}
+  .book h2{margin:.2rem 0 .2rem; font-size:1.15rem}
+  .book p{margin:0 0 1.1rem; color:var(--muted); font-size:.88rem}
+  .field{margin-bottom:.75rem}
+  .field label{display:block; font-size:.82rem; color:#3c4d55; margin-bottom:.3rem}
+  .field input,.field select,.field textarea{
+    width:100%; padding:.7rem .85rem; border:1px solid var(--line); border-radius:10px;
+    font:inherit; font-size:.93rem; background:#fcfefe; color:var(--ink);
+  }
+  .field input:focus,.field select:focus,.field textarea:focus{outline:2px solid #bfe6df; border-color:var(--teal)}
+  .book .btn{width:100%; margin-top:.4rem}
+  .book .note{margin:.7rem 0 0; font-size:.78rem; color:var(--muted); text-align:center}
+
+  section{padding:3.6rem 0}
+  .head{max-width:62ch; margin-bottom:2rem}
+  h2.sec{font-size:clamp(1.45rem,2.5vw,2.05rem); margin:.6rem 0 .55rem; font-weight:800}
+  .head p{color:var(--muted); margin:0}
+
+  .cards{display:grid; grid-template-columns:repeat(3,1fr); gap:1rem}
+  .card{background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:1.4rem; transition:box-shadow .15s ease,transform .15s ease}
+  .card:hover{transform:translateY(-2px); box-shadow:0 18px 40px -28px rgba(15,27,34,.45)}
+  .card h3{margin:.2rem 0 .35rem; font-size:1.03rem}
+  .card p{margin:0; color:var(--muted); font-size:.92rem}
+  .ico{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:var(--mint);margin-bottom:.9rem}
+  .ico svg{width:21px;height:21px;stroke:var(--teal);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+  .split{display:grid; grid-template-columns:.85fr 1.15fr; gap:2.6rem; align-items:center; background:var(--mint2); border:1px solid #dff0ec; border-radius:26px; padding:2.2rem}
+  .portrait{
+    aspect-ratio:4/5; border-radius:20px; position:relative; overflow:hidden;
+    background:linear-gradient(160deg,#dff2ee,#f6fcfb 55%,#e4f4f0);
+    display:flex; flex-direction:column; align-items:center; justify-content:center; gap:.35rem;
+    border:1px solid #cfe9e4; text-align:center; padding:1.4rem;
+  }
+  .mono{
+    width:96px;height:96px;border-radius:50%; display:grid; place-items:center;
+    background:#fff; border:1px solid #cfe9e4; color:var(--teal-dark); font-size:2.1rem; font-weight:800;
+    box-shadow:0 14px 30px -20px rgba(15,118,110,.8); margin-bottom:.5rem;
+  }
+  .portrait strong{font-size:1.02rem}
+  .portrait small{color:#4b7a74; font-size:.83rem; max-width:24ch; line-height:1.6}
+  .portrait .stamp{
+    position:absolute; top:1rem; inset-inline-end:1rem; font-size:.72rem; color:#2f6b64;
+    background:#fff; border:1px solid #cfe9e4; border-radius:999px; padding:.25rem .6rem;
+  }
+  .portrait svg{position:absolute; bottom:-18px; inset-inline-start:-18px; width:150px; height:150px; stroke:#c3e6df; fill:none; stroke-width:1.1; opacity:.9}
+  .split h2{font-size:clamp(1.35rem,2.3vw,1.85rem); margin:.4rem 0 .7rem}
+  .split p{color:var(--muted); margin:0 0 1rem}
+  .ticks{list-style:none; padding:0; margin:0; display:grid; gap:.55rem}
+  .ticks li{display:flex; gap:.6rem; align-items:flex-start; font-size:.94rem}
+  .ticks svg{width:17px;height:17px;flex:0 0 17px;margin-top:.4rem;stroke:var(--teal);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+
+  .prices{display:grid; grid-template-columns:repeat(2,1fr); gap:.6rem 2rem}
+  .prow{display:flex; justify-content:space-between; gap:1rem; padding:.8rem 0; border-bottom:1px dashed var(--line); font-size:.95rem}
+  .prow b{color:var(--teal-dark); white-space:nowrap}
+  .pnote{color:var(--muted); font-size:.85rem; margin-top:1rem}
+
+  .faq{display:grid; gap:.7rem; max-width:820px}
+  details{border:1px solid var(--line); border-radius:14px; padding:1rem 1.15rem; background:#fff}
+  details[open]{border-color:#cfe9e4; background:var(--mint2)}
+  summary{cursor:pointer; font-weight:700; font-size:.98rem; list-style:none}
+  summary::-webkit-details-marker{display:none}
+  details p{margin:.7rem 0 0; color:var(--muted); font-size:.92rem}
+
+  .contact{display:grid; grid-template-columns:1fr 1fr; gap:1.6rem}
+  .panel{background:#fff; border:1px solid var(--line); border-radius:20px; padding:1.6rem}
+  .row{display:flex; gap:.8rem; align-items:flex-start; margin-bottom:1rem; font-size:.95rem; color:#3f5158}
+  .row svg{width:18px;height:18px;flex:0 0 18px;margin-top:.4rem;stroke:var(--teal);fill:none;stroke-width:1.7}
+  .row b{display:block; color:var(--ink)}
+  .hours{width:100%; border-collapse:collapse; font-size:.94rem}
+  .hours th,.hours td{padding:.65rem 0; border-bottom:1px solid var(--line); text-align:start}
+  .hours td{text-align:end; font-weight:700}
+  .hours tr:last-child th,.hours tr:last-child td{border-bottom:0}
+  .now td,.now th{color:var(--teal-dark)}
+
+  footer.site{border-top:1px solid var(--line); padding:2rem 0; color:var(--muted); font-size:.88rem; background:var(--mint2)}
+  .foot{display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap}
+  .foot a{color:var(--teal-dark)}
+
+  @media (max-width:900px){
+    .hero-grid,.split,.contact{grid-template-columns:1fr}
+    .cards{grid-template-columns:1fr 1fr}
+    .prices{grid-template-columns:1fr}
+    nav{display:none}
+  }
+  @media (max-width:560px){ .cards{grid-template-columns:1fr} .bar{height:66px} .hero{padding-top:2.6rem} }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">
+      <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 4c-2 0-2.6 1-4 1S5 4.6 4.4 6.6c-.8 2.6.2 5 1 7.4.5 1.6.7 3.6 1.4 4.8.8 1.3 2.2.6 2.4-1 .2-1.5.3-2.6 1.8-2.6s1.6 1.1 1.8 2.6c.2 1.6 1.6 2.3 2.4 1 .7-1.2.9-3.2 1.4-4.8.8-2.4 1.8-4.8 1-7.4C19 4.6 17.4 5 16 5s-2-1-4-1z"/>
+      </svg>
+      <span>عيادة النور<small>طب وتجميل الأسنان · طنجة</small></span>
+    </a>
+    <nav>
+      <a href="#services">الخدمات</a>
+      <a href="#doctor">الطبيبة</a>
+      <a href="#prices">الأسعار</a>
+      <a href="#faq">أسئلة</a>
+    </nav>
+    <a class="btn btn-main" href="#book">احجز موعداً</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot"></span> مواعيد متاحة هذا الأسبوع</span>
+        <h1>عناية بأسنانك، <em>دون ألم ودون خوف</em>.</h1>
+        <p class="lead">عيادة أسنان في طنجة. فحص كامل، وتنظيف الجير، وحشو، وتركيب. نشرح لك كل خطوة قبل أن نبدأ، ونخبرك بالسعر مسبقاً.</p>
+        <div class="cta">
+          <a class="btn btn-main" href="https://wa.me/212600000000">احجز عبر واتساب</a>
+          <a class="btn btn-line" href="tel:+212600000000">+212 6 00 00 00 00</a>
+        </div>
+        <div class="trust">
+          <div><b>+12 سنة</b> خبرة</div>
+          <div><b>تعقيم</b> لكل أداة</div>
+          <div><b>40 د.م</b> الفحص الأول</div>
+        </div>
+      </div>
+      <div class="book" id="book">
+        <h2>احجز موعدك في دقيقة</h2>
+        <p>املأ المعلومات وأرسلها عبر واتساب، وسنرد عليك بالوقت المتاح.</p>
+        <form id="bookForm">
+          <div class="field">
+            <label for="name">الاسم</label>
+            <input id="name" name="name" type="text" placeholder="الاسم الكامل" required>
+          </div>
+          <div class="field">
+            <label for="phone">الهاتف</label>
+            <input id="phone" name="phone" type="tel" placeholder="06 00 00 00 00" required>
+          </div>
+          <div class="field">
+            <label for="service">نوع الخدمة</label>
+            <select id="service" name="service">
+              <option>فحص واستشارة</option>
+              <option>تنظيف الجير</option>
+              <option>حشو</option>
+              <option>تجميل / تبييض</option>
+              <option>ألم طارئ</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="when">الوقت المناسب</label>
+            <input id="when" name="when" type="text" placeholder="مثال: غداً بعد العصر">
+          </div>
+          <button class="btn btn-main" type="submit">أرسل الطلب عبر واتساب</button>
+          <p class="note">الحجز لا يعد مؤكداً حتى نرد عليك.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow"><span class="dot"></span> الخدمات</span>
+        <h2 class="sec">ما الذي نعالجه</h2>
+        <p>من الفحص العادي إلى التركيب والتجميل. نشرح لك كل خدمة قبل أن تبدأ.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 4c-2 0-2.6 1-4 1S5 4.6 4.4 6.6c-.8 2.6.2 5 1 7.4.5 1.6.7 3.6 1.4 4.8.8 1.3 2.2.6 2.4-1 .2-1.5.3-2.6 1.8-2.6s1.6 1.1 1.8 2.6c.2 1.6 1.6 2.3 2.4 1 .7-1.2.9-3.2 1.4-4.8.8-2.4 1.8-4.8 1-7.4C19 4.6 17.4 5 16 5s-2-1-4-1z"/></svg></div>
+          <h3>فحص واستشارة</h3>
+          <p>فحص كامل للفم مع صورة، وشرح للخيارات والسعر قبل أي علاج.</p>
+        </article>
+        <article class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 14c2-4 4-6 8-6s6 2 8 6"/><path d="M7 18h10"/><path d="M9 8V5M15 8V5"/></svg></div>
+          <h3>تنظيف الجير</h3>
+          <p>إزالة الجير والتكلس بالموجات، مع التلميع. 30 دقيقة تقريباً.</p>
+        </article>
+        <article class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l7 4v5c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V7l7-4z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <h3>حشو وعلاج التسوس</h3>
+          <p>حشو بلون السن، دون ألم، وفي جلسة واحدة غالباً.</p>
+        </article>
+        <article class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M8 12h8M12 8v8"/></svg></div>
+          <h3>تجميل وتبييض</h3>
+          <p>تبييض احترافي في العيادة، مع نصائح لتدوم النتيجة.</p>
+        </article>
+        <article class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/><circle cx="8" cy="8" r="2"/><circle cx="16" cy="16" r="2"/></svg></div>
+          <h3>تقويم وتركيب</h3>
+          <p>خطة تقويم واضحة، وتركيب تيجان وجسور حسب الحالة.</p>
+        </article>
+        <article class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a7 7 0 0 1 14 0c0 5.5-7 10-7 10z"/><path d="M9 11h6"/></svg></div>
+          <h3>ألم طارئ</h3>
+          <p>نستقبل الحالات المستعجلة في اليوم نفسه إذا توفر مكان.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="doctor">
+    <div class="wrap">
+      <div class="split">
+        <div class="portrait">
+          <span class="stamp">متاحة هذا الأسبوع</span>
+          <div class="mono">س</div>
+          <strong>د. سلمى بنعلي</strong>
+          <small>طبيبة أسنان — علاج وتجميل</small>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4c-2 0-2.6 1-4 1S5 4.6 4.4 6.6c-.8 2.6.2 5 1 7.4.5 1.6.7 3.6 1.4 4.8.8 1.3 2.2.6 2.4-1 .2-1.5.3-2.6 1.8-2.6s1.6 1.1 1.8 2.6c.2 1.6 1.6 2.3 2.4 1 .7-1.2.9-3.2 1.4-4.8.8-2.4 1.8-4.8 1-7.4C19 4.6 17.4 5 16 5s-2-1-4-1z"/></svg>
+        </div>
+        <div>
+          <span class="eyebrow"><span class="dot"></span> عن العيادة</span>
+          <h2>طبيبة واحدة تعرف ملفك من البداية إلى النهاية</h2>
+          <p>تعمل العيادة بنظام المواعيد، ولكل مريض وقته. نشرح لك الحالة بالصور، ونعرض عليك الخيارات والأسعار لتختار دون ضغط.</p>
+          <ul class="ticks">
+            <li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg> تعقيم كامل للأدوات بعد كل مريض</li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg> سعر مكتوب قبل بداية العلاج</li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg> متابعة بعد العلاج عبر الهاتف</li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg> مواعيد مسائية لمن يعملون</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="prices">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow"><span class="dot"></span> الأسعار</span>
+        <h2 class="sec">أسعار ابتدائية</h2>
+        <p>هذه أسعار إرشادية. يُحدَّد السعر النهائي بعد الفحص، وتعرفه قبل أن نبدأ.</p>
+      </div>
+      <div class="prices">
+        <div class="prow"><span>فحص واستشارة</span><b>40 د.م</b></div>
+        <div class="prow"><span>تنظيف الجير</span><b>من 250 د.م</b></div>
+        <div class="prow"><span>حشو بسيط</span><b>من 300 د.م</b></div>
+        <div class="prow"><span>حشو عميق / عصب</span><b>من 700 د.م</b></div>
+        <div class="prow"><span>تبييض في العيادة</span><b>من 1200 د.م</b></div>
+        <div class="prow"><span>تاج / جسر</span><b>حسب الحالة</b></div>
+      </div>
+      <p class="pnote">لا يُدفع أي مبلغ قبل العلاج، وتُدفع كل جلسة على حدة إلا إذا اتفقنا على غير ذلك.</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow"><span class="dot"></span> أسئلة متكررة</span>
+        <h2 class="sec">هل لديك أي سؤال؟</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>هل يجب أن أحجز أم آتي مباشرة؟</summary>
+          <p>الحجز أفضل، لأن العيادة تعمل بنظام المواعيد. وإذا كان لديك ألم شديد، اتصل بنا لنرى إن كان هناك موعد في اليوم نفسه.</p>
+        </details>
+        <details>
+          <summary>هل يُقبل التأمين؟</summary>
+          <p>نمنحك فاتورة بالعلاج لترسلها إلى شركة التأمين. عليك أن تتحقق مع صندوقك إن كان يغطي هذا النوع من العلاجات.</p>
+        </details>
+        <details>
+          <summary>كم تستغرق جلسة التنظيف؟</summary>
+          <p>حوالي 30 دقيقة، حسب كمية الجير. لا تسبب ألماً، وإذا كنت حساساً نستخدم تخديراً موضعياً.</p>
+        </details>
+        <details>
+          <summary>هل تستقبلون الأطفال؟</summary>
+          <p>نعم، من سن 4 سنوات. تكون الجلسة الأولى قصيرة ليتعرف الطفل على العيادة دون خوف.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow"><span class="dot"></span> أين نحن ومتى</span>
+        <h2 class="sec">العيادة والمواعيد</h2>
+      </div>
+      <div class="contact">
+        <div class="panel">
+          <div class="row">
+            <svg viewBox="0 0 24 24"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <span><b>العنوان</b>شارع الجيش الملكي، عمارة 12، الطابق الأول، طنجة</span>
+          </div>
+          <div class="row">
+            <svg viewBox="0 0 24 24"><path d="M21 16.9v2.1a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 1.1 3.2 2 2 0 0 1 3.1 1h2.1a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L6.5 8.6a16 16 0 0 0 6 6l1-1a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            <span><b>الهاتف / واتساب</b>+212 6 00 00 00 00</span>
+          </div>
+          <div class="row">
+            <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg>
+            <span><b>البريد</b>contact@exemple.ma</span>
+          </div>
+          <a class="btn btn-main" href="https://wa.me/212600000000">تواصل عبر واتساب</a>
+        </div>
+        <div class="panel">
+          <table class="hours">
+            <tr class="now"><th>الاثنين — الجمعة</th><td>09:00 — 19:00</td></tr>
+            <tr><th>السبت</th><td>09:00 — 14:00</td></tr>
+            <tr><th>الأحد</th><td>مغلق</td></tr>
+            <tr><th>الحالات المستعجلة</th><td>عبر الهاتف</td></tr>
+          </table>
+          <p class="pnote">تُقبل المواعيد الأخيرة قبل ساعة من الإغلاق.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap foot">
+    <div>© 2026 عيادة النور لطب الأسنان — طنجة.</div>
+    <div>صفحة تجريبية من نموذج أعمال · <a href="#top">إلى الأعلى</a></div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('bookForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var v = function (id) { return document.getElementById(id).value.trim(); };
+    var msg = 'طلب موعد\nالاسم: ' + v('name') + '\nالهاتف: ' + v('phone') +
+              '\nالخدمة: ' + v('service') + '\nالوقت المناسب: ' + v('when');
+    window.open('https://wa.me/212600000000?text=' + encodeURIComponent(msg), '_blank');
+  });
+</script>
+</body>
+</html>
